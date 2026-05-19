@@ -24,3 +24,8 @@ Thumbs.db
 
 # Config overrides (keep templates)
 config/database.local.php
+
+# Test files
+*-test.php
+*test-*.php
+import-*.php

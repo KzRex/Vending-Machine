@@ -6,10 +6,10 @@
  */
 
 return [
-    'host' => 'localhost',
-    'dbname' => 'vending_machine',
-    'username' => 'root',
-    'password' => 'kzroot',
+    'host' => 'sql12.freesqldatabase.com',
+    'dbname' => 'sql12827472',
+    'username' => 'sql12827472',
+    'password' => '4Y5DzQlCbZ',
     'charset' => 'utf8mb4',
     'options' => [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
